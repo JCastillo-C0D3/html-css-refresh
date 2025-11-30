@@ -1,0 +1,1 @@
+Hey in this little welcome website ui. Im just trying to practice and make this website possible since i starter a job about 2 month ago and i having have time to code because when i come home im so tire. (By the way im working as a garbage man.) i Know it will look great and they way it looks in the example image. Thanks and like always Happy coding.
